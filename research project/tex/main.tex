@@ -1,70 +1,182 @@
 \documentclass[12pt,a4paper]{article}
+
 \usepackage[margin=1in]{geometry}
+\usepackage{amsmath}
 \usepackage{natbib}
 \usepackage{bibentry}
+\usepackage[hidelinks]{hyperref}
+\urlstyle{same}
+
+% Repeated full references should not create duplicate hyperlink targets.
+\makeatletter
+\newcommand{\repeatbibentry}[1]{%
+    \begingroup
+    \let\hyper@natanchorstart\@gobble
+    \let\hyper@natanchorend\@empty
+    \bibentry{#1}%
+    \endgroup
+}
+\makeatother
+
 \bibliographystyle{apalike}
 \pagestyle{empty}
+\setlength{\emergencystretch}{1em}
 
 \begin{document}
-\nobibliography*
+
+\nobibliography{bib/references}
+
 \section*{Jingxian Liu}
 
 \noindent\textbf{Fields/Subfields:} Labor Economics, Demographic Economics, Applied Econometrics
 
 \medskip
+
 \noindent\textbf{Keywords:} Wage inequality, Intergenerational mobility,
 Demographic structure, Population aging, Fertility, Gender inequality,
 Labor supply, Household consumption
 
-\renewcommand{\refname}{Papers}
-\nocite{autor2008,card2013,kleven2019,chetty2014,jaimovich2009}
-\bibliography{bib/references}
+\section*{Papers}
+
+\begin{list}{}{
+    \setlength{\leftmargin}{1.5em}
+    \setlength{\itemindent}{-1.5em}
+    \setlength{\itemsep}{0.5em}
+}
+    \item \bibentry{autor2008}.
+    \item \bibentry{card2013}.
+    \item \bibentry{kleven2019}.
+    \item \bibentry{chetty2014}.
+    \item \bibentry{jaimovich2009}.
+\end{list}
 
 \section*{The R.A.P. Framework}
 
 \bigskip
-\noindent\bibentry{autor2008}.
+\noindent\repeatbibentry{autor2008}.
 
 \begin{description}
-  \item[Research Question:] What explains the sharp rise in U.S. wage inequality since the 1980s?
-  \item[Answer:] The rise in wage inequality was not simply a one-time event, and these patterns may be partly explained by a broader version of the skill-biased technological change hypothesis.
-  \item[Positioning:] Some recent studies argue that wage inequality rose mainly in the early 1980s because of the declining real minimum wage and changes in the workforce. This paper revisits that argument by looking separately at the upper and lower parts of the wage distribution and considering the role of longer-term changes in the demand for skills.
+    \item[Research Question:] What explains the sharp rise in U.S. wage inequality since the 1980s?
+
+    \item[Answer:] The rise in wage inequality was not simply a one-time event, and these patterns may be partly explained by a broader version of the skill-biased technological change hypothesis.
+
+    \item[Positioning:] Some recent studies argue that wage inequality rose mainly in the early 1980s because of the declining real minimum wage and changes in the workforce. This paper revisits that argument by looking separately at the upper and lower parts of the wage distribution and considering the role of longer-term changes in the demand for skills.
 \end{description}
 
 \bigskip
-\noindent\bibentry{card2013}.
+\noindent\repeatbibentry{card2013}.
 
 \begin{description}
-  \item[Research Question:] How do changes in employer wage premiums and worker–employer matching help explain the rise in wage inequality in West Germany?
-  \item[Answer:] Rising dispersion in worker-specific and establishment-specific wage components, together with stronger sorting of high-wage workers into high-premium establishments, accounts for nearly all of the increase in wage inequality.
-  \item[Positioning:] Earlier explanations focused on changes in skill supply and demand, while studies of employer wage premiums offered little evidence on how their contribution to inequality changed over time. This paper distinguishes changes in worker heterogeneity, establishment premiums, and worker sorting to examine how much workplaces contributed to rising wage inequality.
+    \item[Research Question:] How do changes in employer wage premiums and worker--employer matching help explain the rise in wage inequality in West Germany?
+
+    \item[Answer:] Rising dispersion in worker-specific and establishment-specific wage components, together with stronger sorting of high-wage workers into high-premium establishments, accounts for nearly all of the increase in wage inequality.
+
+    \item[Positioning:] Earlier explanations focused on changes in skill supply and demand, while studies of employer wage premiums offered little evidence on how their contribution to inequality changed over time. This paper distinguishes changes in worker heterogeneity, establishment premiums, and worker sorting to examine how much workplaces contributed to rising wage inequality.
 \end{description}
 
 \bigskip
-\noindent\bibentry{kleven2019}.
+\noindent\repeatbibentry{kleven2019}.
 
 \begin{description}
-  \item[Research Question:] Why does gender earnings inequality persist despite the narrowing of gender gaps in education and the introduction of anti-discrimination policies?
-  \item[Answer:] Female child penalties account for most of the remaining gender earnings inequality.
-  \item[Positioning:] Persistent gender earnings gaps despite convergence in education motivate examining parenthood beyond traditional decompositions that condition on occupation and other job characteristics. Building on earlier studies of motherhood penalties, this paper treats those characteristics as potential channels and quantifies how child penalties contribute to aggregate gender inequality over time.
+    \item[Research Question:] Why does gender earnings inequality persist despite the narrowing of gender gaps in education and the introduction of anti-discrimination policies?
+
+    \item[Answer:] Female child penalties account for most of the remaining gender earnings inequality.
+
+    \item[Positioning:] Persistent gender earnings gaps despite convergence in education motivate examining parenthood beyond traditional decompositions that condition on occupation and other job characteristics. Building on earlier studies of motherhood penalties, this paper treats those characteristics as potential channels and quantifies how child penalties contribute to aggregate gender inequality over time.
 \end{description}
 
 \bigskip
-\noindent\bibentry{chetty2014}.
+\noindent\repeatbibentry{chetty2014}.
 
 \begin{description}
-  \item[Research Question:] What does intergenerational mobility look like in the United States as a whole and across its regions?
-  \item[Answer:] Intergenerational mobility varies across areas, with higher upward mobility in areas with less residential segregation, less income inequality, better primary schools, greater social capital, and greater family stability.
-  \item[Positioning:] Earlier research mainly compared relative mobility across countries, but differences in data and methods made comparisons difficult and shed little light on local opportunities for children from low-income families. This paper uses a common administrative dataset to measure relative and absolute mobility across the United States and examine the local characteristics associated with each.
+    \item[Research Question:] What does intergenerational mobility look like in the United States as a whole and across its regions?
+
+    \item[Answer:] Intergenerational mobility varies across areas, with higher upward mobility in areas with less residential segregation, less income inequality, better primary schools, greater social capital, and greater family stability.
+
+    \item[Positioning:] Earlier research mainly compared relative mobility across countries, but differences in data and methods made comparisons difficult and shed little light on local opportunities for children from low-income families. This paper uses a common administrative dataset to measure relative and absolute mobility across the United States and examine the local characteristics associated with each.
 \end{description}
 
 \bigskip
-\noindent\bibentry{jaimovich2009}.
+\noindent\repeatbibentry{jaimovich2009}.
 
 \begin{description}
-  \item[Research Question:] How do changes in the age composition of the workforce affect business cycle volatility in the G7 countries?
-  \item[Answer:] Changes in workforce age composition account for a significant fraction of the variation in business cycle volatility across the G7 and approximately one-fifth to one-third of the moderation in U.S. volatility.
-  \item[Positioning:] Research on the Great Moderation focused on the decline in U.S. volatility after the mid-1980s, while earlier studies showed that young and older workers were more sensitive to business cycles. This paper links these age differences to demographic shifts across the G7 to help explain both the earlier rise and later decline in U.S. volatility.
+    \item[Research Question:] How do changes in the age composition of the workforce affect business cycle volatility in the G7 countries?
+
+    \item[Answer:] Changes in workforce age composition account for a significant fraction of the variation in business cycle volatility across the G7 and approximately one-fifth to one-third of the moderation in U.S. volatility.
+
+    \item[Positioning:] Research on the Great Moderation focused on the decline in U.S. volatility after the mid-1980s, while earlier studies showed that young and older workers were more sensitive to business cycles. This paper links these age differences to demographic shifts across the G7 to help explain both the earlier rise and later decline in U.S. volatility.
 \end{description}
+
+% Paragraph formatting for the proposal only.
+\begingroup
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.4em}
+
+\section*{My R.A.P.}
+
+\textbf{Research question}
+
+How persistent is lower-tail wage compression after a minimum wage increase, and does subsequent wage growth above the floor reverse part of the initial compression?
+
+\textbf{Expected answer}
+
+The working hypothesis is that a minimum wage increase will raise wages at the bottom first, with subsequent wage adjustments by firms and worker mobility spreading the gains above the wage floor, partially reversing the initial compression while preserving the gains at the bottom.
+
+\textbf{Positioning statement}
+
+Evidence of minimum wage spillovers \citep{cengiz2019,engbom2022} raises a question about persistence: wage gains at the bottom may survive even as subsequent gains above the floor reverse the initial compression. This project will track these responses after U.S. state minimum wage increases and examine whether wage competition and worker mobility can explain their timing.
+
+\section*{Motivation}
+
+A minimum wage increase can raise pay at the bottom and narrow wage gaps. Whether this compression persists over the following two years depends partly on how firms paying above the new minimum respond. These firms may also raise wages to recruit and retain workers, restoring some of the initial wage differences.
+
+A wider gap does not necessarily mean that workers at the bottom have lost their gains. Their wages may remain above the path without the reform while wages further up the distribution rise as well. Alternatively, the initial gains at the bottom may fade. The empirical analysis will distinguish these possibilities by estimating wage responses at different points in the distribution.
+
+\citet*{autor2016} find that minimum wages reduce lower-tail wage inequality in the United States, although by less than earlier estimates suggested. \citet{cengiz2019} find that low-wage employment remains broadly unchanged over the five years following state minimum wage increases, while modest spillovers add to the direct wage gains. In Brazil, \citet{engbom2022} find much wider spillovers and use an equilibrium search model to explain how firms' wage responses and worker reallocation reshape the distribution. Building on these findings, this project will examine whether wage gains above the floor develop gradually enough to weaken an initial compression over time.
+
+\section*{Research outline}
+
+\subsection*{1. Data and measurement}
+
+The empirical analysis will use publicly available microdata from the U.S. Current Population Survey (CPS) Outgoing Rotation Groups, together with state and federal minimum wage records. The initial sample will cover reforms between 1979 and 2016 and follow wage responses during the first two years after each reform. The wage sample will consist of wage and salary workers aged 18--64. Hourly wages will be taken directly from reported values where available and otherwise calculated as usual weekly earnings divided by usual weekly hours, then converted to real wages.
+
+Survey weights will be used to construct state-level wage distributions and calculate the 10th and 25th percentiles, P10 and P25. The main measure of lower-tail inequality will be the P25--P10 log wage gap, defined as \(G=\log(P25/P10)\). Shares of employed workers in fixed real-wage bins will show bunching around the minimum wage and the reach of wage gains above it. I will also calculate the pre-reform share of workers earning between the old and new minimum wages as a measure of direct exposure.
+
+\subsection*{2. Empirical strategy}
+
+The analysis will begin with a mechanical wage adjustment exercise. Holding the pre-reform composition of workers fixed and assuming uniform coverage and full enforcement, wages below the new minimum will be raised to that floor. Recalculating P10, P25, and their log gap will provide a benchmark for comparing reforms with similar mechanical compression.
+
+An event study will compare reform states with states whose minimum wages remain unchanged and whose pre-reform wage trends are similar. Each reform will be aligned by its implementation date, using the preceding year as the baseline. Sample selection will prioritize reforms with no further minimum wage increases during the observation window. Comparisons will first be constructed separately for each reform, then aggregated to estimate average responses in the first and second years.
+
+Let \(\tau_{10}(h)\) and \(\tau_{25}(h)\) denote the estimated policy effects on log wages at P10 and P25, where \(h\) is time since the reform. With the same sample and aggregation weights for both estimates, the policy effect on the P25--P10 log wage gap is
+\[
+    \Delta G(h) = \tau_{25}(h) - \tau_{10}(h).
+\]
+
+Initial compression can fade because policy gains at P10 erode, gains at P25 grow, or both. Estimating the two responses separately will show their respective contributions to the path of \(\Delta G(h)\). The model will then examine how firms' wage adjustments and worker mobility generate these distributional changes.
+
+Employment rates, average hours, and the composition of employed workers will also be examined using CPS data. A decline in low-wage employment, for example, can shift the observed wage distribution upward even without wage increases in the remaining jobs. Standard errors will be clustered by state. Robustness checks will vary the comparison groups, wage measures, and observation windows.
+
+\subsection*{3. Model and counterfactuals}
+
+The model will combine wage competition between firms with on-the-job search. Firms differ in productivity and offer wages to recruit and retain workers. Workers compare the value of their current job with new opportunities. Firms can adjust wages immediately after a minimum wage increase, while workers take time to move between jobs. The model will test whether these adjustments can reproduce the timing of wage responses in the data, distinguishing further wage changes within firms from workers moving into jobs whose wages have already increased.
+
+I will calibrate a simplified wage-posting model using the pre-reform wage distribution and information on worker flows, starting with a small number of firm types and allowing for job separation. The next step will be to compute the equilibrium wage distributions before and after the reform and solve for the transition between them. Post-reform responses will be used to test the model rather than calibrate it. For example, if P10 rises in the first year and P25 responds mainly in the second, the model will need to reproduce both paths with the same parameter values.
+
+Productivity and price paths will be held fixed when comparing wage distributions with and without the minimum wage increase. Further simulations will vary the rate at which employed workers receive job offers to measure how the size and timing of wage spillovers depend on mobility within the model.
+
+\section*{References}
+
+\begin{list}{}{
+    \setlength{\leftmargin}{1.5em}
+    \setlength{\itemindent}{-1.5em}
+    \setlength{\itemsep}{0.5em}
+}
+    \item \bibentry{autor2016}.
+    \item \bibentry{cengiz2019}.
+    \item \bibentry{engbom2022}.
+\end{list}
+
+\endgroup
 
 \end{document}
